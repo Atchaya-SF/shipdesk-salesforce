@@ -1,0 +1,7 @@
+﻿Customer,Order Date,Order Number,Region,Status
+TEST - Acme Retail,2026-11-01,ORD-1001,EMEA,Shipped
+TEST - Acme Retail,2026-11-02,ORD-1002,EMEA,Shipped
+TEST - Northwind Foods,2026-11-03,ORD-1003,NA,Shipped
+TEST - Northwind Foods,2026-11-04,ORD-1004,NA,Delivered
+TEST - Globex Fashion,2026-11-05,ORD-1005,APAC,Paid
+TEST - Globex Fashion,2026-11-06,ORD-1006,APAC,Shipped
