@@ -1,4 +1,4 @@
-@RestResource(urlMapping='/shipments/v1/*')
+@RestResource(urlMapping=' /shipments/v1/*')
 global without sharing class ShipmentWebhook {
     global class Payload {
         public String trackingNumber;
