@@ -14,3 +14,8 @@ package.xml
 node_modules/
 
 **/profiles/**
+
+**/reportTypes/Program_*
+**/reportTypes/flow_orchestration_*
+**/reportTypes/screen_flows_prebuilt_crt*
+**/flows/sfdc_default_*
