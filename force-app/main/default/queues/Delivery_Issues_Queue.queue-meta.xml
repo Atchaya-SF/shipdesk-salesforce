@@ -3,12 +3,6 @@
     <doesIncludeBosses>false</doesIncludeBosses>
     <doesSendEmailToMembers>false</doesSendEmailToMembers>
     <name>Delivery Issues Queue</name>
-    <queueMembers>
-        <users>
-            <user>atchuravi2108+agent@gmail.com</user>
-            <user>atchuravi2108+manager@gmail.com</user>
-        </users>
-    </queueMembers>
     <queueSobject>
         <sobjectType>Case</sobjectType>
     </queueSobject>

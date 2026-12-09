@@ -10,19 +10,19 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>DHL,</fullName>
+                <fullName>DHL</fullName>
                 <default>false</default>
-                <label>DHL,</label>
+                <label>DHL</label>
             </value>
             <value>
-                <fullName>UPS,</fullName>
+                <fullName>UPS</fullName>
                 <default>false</default>
-                <label>UPS,</label>
+                <label>UPS</label>
             </value>
             <value>
-                <fullName>FedEx,</fullName>
+                <fullName>FedEx</fullName>
                 <default>false</default>
-                <label>FedEx,</label>
+                <label>FedEx</label>
             </value>
             <value>
                 <fullName>PostNL</fullName>

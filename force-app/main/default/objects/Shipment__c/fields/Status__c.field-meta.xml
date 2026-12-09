@@ -10,29 +10,29 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>Label Created,</fullName>
+                <fullName>Label Created</fullName>
                 <default>false</default>
-                <label>Label Created,</label>
+                <label>Label Created</label>
             </value>
             <value>
-                <fullName>In Transit,</fullName>
+                <fullName>In Transit</fullName>
                 <default>false</default>
-                <label>In Transit,</label>
+                <label>In Transit</label>
             </value>
             <value>
-                <fullName>Out for Delivery,</fullName>
+                <fullName>Out for Delivery</fullName>
                 <default>false</default>
-                <label>Out for Delivery,</label>
+                <label>Out for Delivery</label>
             </value>
             <value>
-                <fullName>Delivered,</fullName>
+                <fullName>Delivered</fullName>
                 <default>false</default>
-                <label>Delivered,</label>
+                <label>Delivered</label>
             </value>
             <value>
-                <fullName>Delayed,</fullName>
+                <fullName>Delayed</fullName>
                 <default>false</default>
-                <label>Delayed,</label>
+                <label>Delayed</label>
             </value>
             <value>
                 <fullName>Exception</fullName>
