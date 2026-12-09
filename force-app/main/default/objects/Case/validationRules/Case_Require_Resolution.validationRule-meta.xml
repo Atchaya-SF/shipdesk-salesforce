@@ -3,5 +3,5 @@
     <fullName>Case_Require_Resolution</fullName>
     <active>true</active>
     <errorConditionFormula>AND(ISPICKVAL(Status, &quot;Closed&quot;), ISBLANK( Resolution__c ))</errorConditionFormula>
-    <errorMessage>Please enter a resolution before closing this case (ShipDesk v1.1).</errorMessage>
+    <errorMessage>Please enter a resolution before closing this case (ShipDesk v1.2).</errorMessage>
 </ValidationRule>
