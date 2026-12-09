@@ -15,7 +15,16 @@ node_modules/
 
 **/profiles/**
 
+
 **/reportTypes/Program_*
 **/reportTypes/flow_orchestration_*
 **/reportTypes/screen_flows_prebuilt_crt*
 **/flows/sfdc_default_*
+
+
+**/layouts/LiveChatTranscript*
+**/layouts/WorkType-*
+**/layouts/Knowledge__kav-*
+**/objects/Knowledge__kav/**
+**/assignmentRules/Lead.assignmentRules-meta.xml
+
